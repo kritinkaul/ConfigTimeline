@@ -1,0 +1,25 @@
+Pre-Demo Checklist
+==================
+
+Before sharing/demoing, verify:
+
+□ Docker is installed and running
+□ Run: docker-compose up --build
+□ Frontend loads: http://localhost:3000
+□ Backend responds: http://localhost:8000
+□ API docs work: http://localhost:8000/docs
+□ Can click through all 3 services
+□ Point-in-time query works (select date 3 months ago)
+□ Search works (try "pool_size")
+□ No errors in browser console (F12)
+
+Quick Test Commands:
+-------------------
+# Health check
+curl http://localhost:8000/
+
+# Get services
+curl http://localhost:8000/services
+
+# Get config
+curl http://localhost:8000/configs/user-service/production
